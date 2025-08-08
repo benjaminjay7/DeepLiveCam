@@ -1,0 +1,91 @@
+{
+  "CTk": {
+    "fg_color": ["#FFFFFF", "#2D2D2D"]
+  },
+  "CTkToplevel": {
+    "fg_color": ["#FFFFFF", "#2D2D2D"]
+  },
+  "CTkFrame": {
+    "corner_radius": 0,
+    "border_width": 0,
+    "fg_color": ["#F0F0F0", "#3C3C3C"],
+    "top_fg_color": ["#E0E0E0", "#4B4B4B"],
+    "border_color": ["#B0B0B0", "#5A5A5A"]
+  },
+  "CTkButton": {
+    "corner_radius": 0,
+    "border_width": 0,
+    "fg_color": ["#007ACC", "#007ACC"],
+    "hover_color": ["#005EA3", "#005EA3"],
+    "border_color": ["#004C8A", "#004C8A"],
+    "text_color": ["#FFFFFF", "#FFFFFF"],
+    "text_color_disabled": ["gray74", "gray60"]
+  },
+  "CTkLabel": {
+    "corner_radius": 0,
+    "fg_color": "transparent",
+    "text_color": ["#000000", "#FFFFFF"]
+  },
+  "CTkEntry": {
+    "corner_radius": 0,
+    "border_width": 2,
+    "fg_color": ["#FFFFFF", "#333333"],
+    "border_color": ["#A0A0A0", "#5A5A5A"],
+    "text_color": ["#000000", "#FFFFFF"],
+    "placeholder_text_color": ["gray52", "gray62"]
+  },
+  "CTkSwitch": {
+    "corner_radius": 1000,
+    "border_width": 3,
+    "button_length": 0,
+    "fg_color": ["#939BA2", "#4A4D50"],
+    "progress_color": ["#2aa666", "#1f538d"],
+    "button_color": ["#444444", "#D5D9DE"],
+    "button_hover_color": ["#333333", "#FFFFFF"],
+    "text_color": ["#000000", "#FFFFFF"],
+    "text_color_disabled": ["gray60", "gray45"]
+  },
+  "CTkOptionMenu": {
+    "corner_radius": 0,
+    "fg_color": ["#2aa666", "#1f538d"],
+    "button_color": ["#3cb666", "#14375e"],
+    "button_hover_color": ["#234567", "#1e2c40"],
+    "text_color": ["#FFFFFF", "#FFFFFF"],
+    "text_color_disabled": ["gray74", "gray60"]
+  },
+  "CTkSlider": {
+    "corner_radius": 1000,
+    "button_corner_radius": 1000,
+    "border_width": 6,
+    "button_length": 0,
+    "fg_color": ["#939BA2", "#4A4D50"],
+    "progress_color": ["gray40", "#AAB0B5"],
+    "button_color": ["#2aa666", "#1f538d"],
+    "button_hover_color": ["#3cb666", "#14375e"]
+  },
+  "CTkFont": {
+    "macOS": {
+      "family": "Avenir",
+      "size": 18,
+      "weight": "normal"
+    },
+    "Windows": {
+      "family": "Corbel",
+      "size": 18,
+      "weight": "normal"
+    },
+    "Linux": {
+      "family": "Montserrat",
+      "size": 18,
+      "weight": "normal"
+    }
+  },
+  "DropdownMenu": {
+    "fg_color": ["#FFFFFF", "#2D2D2D"],
+    "hover_color": ["#E0E0E0", "#4B4B4B"],
+    "text_color": ["#000000", "#FFFFFF"]
+  },
+  "URL": {
+    "text_color": ["#007ACC", "#1E90FF"]
+  }
+}
